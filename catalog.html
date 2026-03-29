@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог - AutoDrive</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-row">
+      <a class="logo" href="index.html">AutoDrive</a>
+      <button class="menu-button" id="menuButton">Меню</button>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="services.html">Услуги</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>Каталог автомобилей</h1>
+
+      <label for="priceFilter">Показать авто до:</label>
+      <select id="priceFilter">
+        <option value="all">Любой цены</option>
+        <option value="1500000">1 500 000 ₽</option>
+        <option value="2000000">2 000 000 ₽</option>
+        <option value="3000000">3 000 000 ₽</option>
+      </select>
+
+      <div class="cards cars-grid">
+        <article class="card car-card" data-price="1400000">
+          <h3>Lada Vesta</h3>
+          <p>2023 год, механика, 1.6 л</p>
+          <p class="price">1 400 000 ₽</p>
+        </article>
+
+        <article class="card car-card" data-price="1900000">
+          <h3>Kia Rio</h3>
+          <p>2022 год, автомат, 1.6 л</p>
+          <p class="price">1 900 000 ₽</p>
+        </article>
+
+        <article class="card car-card" data-price="2600000">
+          <h3>Hyundai Creta</h3>
+          <p>2024 год, автомат, 2.0 л</p>
+          <p class="price">2 600 000 ₽</p>
+        </article>
+
+        <article class="card car-card" data-price="3200000">
+          <h3>Toyota Camry</h3>
+          <p>2023 год, автомат, 2.5 л</p>
+          <p class="price">3 200 000 ₽</p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 AutoDrive</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
