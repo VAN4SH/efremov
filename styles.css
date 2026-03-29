@@ -8,6 +8,13 @@ body {
   color: #222;
   background-color: #f7f7f7;
   line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
 }
 
 .container {
